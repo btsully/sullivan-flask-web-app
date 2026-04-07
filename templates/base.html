@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>{% block title %}   {% endblock %}</title>
+    <link rel="stylesheet” type="text/css" href="{{ url_for('static', filename='css/external_stylesheet.css') }} />
+</head>
+<body>
+    <div id="container">
+        <header>
+            <h1>Welcome to BAIS 3300</h1>
+        </header>
+    
+        {% block body %}
+
+        {% endblock %}
+
+        <footer>
+            Rights Reserved
+        </footer>
+    </div>
+
+
+</body>
+</html>
